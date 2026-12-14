@@ -5,12 +5,14 @@
 
 # Agent Manifest
 
+*Agent Manifest v1.0 (Capucci, 2026), first published 2 March 2026, DOI [10.5281/zenodo.18833956](https://doi.org/10.5281/zenodo.18833956). Not affiliated with other projects that use the same name — see [projects with similar names](https://agent-manifest-spec.org/docs/comparison.html#projects-with-similar-names-or-adjacent-goals).*
+
 A declarative specification for AI agent identity, authority, and operational boundaries — making agent identity, declared authority, and operational boundaries legible before execution.
 
 **Start here**
 
 - **Visitors / reviewers** — [agent-manifest-spec.org](https://agent-manifest-spec.org)
-- **Developers / builders** — [agent-manifest](https://github.com/agent-manifest/agent-manifest) (specification, schema, 5-minute integration)
+- **Developers / builders** — [agent-manifest](https://github.com/agent-manifest/agent-manifest) (specification, schema, 5-minute integration) · npm: [`@agent-manifest/client`](https://www.npmjs.com/package/@agent-manifest/client), [`@agent-manifest/cli`](https://www.npmjs.com/package/@agent-manifest/cli), [`@agent-manifest/schema`](https://www.npmjs.com/package/@agent-manifest/schema)
 - **Researchers / conceptual readers** — [∈ Principle](https://github.com/agent-manifest/e-principle) (philosophical foundation)
 
 ---
@@ -52,6 +54,8 @@ A manifest makes declared identity and boundaries legible. Whether those declara
 | Repository | Role |
 |---|---|
 | [agent-manifest](https://github.com/agent-manifest/agent-manifest) | Core specification and JSON schema |
+| [agent-manifest-client](https://github.com/agent-manifest/agent-manifest-client) | Reading client and schema package — npm [`@agent-manifest/client`](https://www.npmjs.com/package/@agent-manifest/client), [`@agent-manifest/schema`](https://www.npmjs.com/package/@agent-manifest/schema) |
+| [agent-manifest-cli](https://github.com/agent-manifest/agent-manifest-cli) | Command-line validator — npm [`@agent-manifest/cli`](https://www.npmjs.com/package/@agent-manifest/cli) |
 | [agent-manifest-registry](https://github.com/agent-manifest/agent-manifest-registry) | Governance model and discovery layer |
 | [agent-manifest-dataset](https://github.com/agent-manifest/agent-manifest-dataset) | Public registry of declared manifests |
 | [agent-manifest-ambassador](https://github.com/agent-manifest/agent-manifest-ambassador) | Conversational manifest generator |
@@ -95,7 +99,7 @@ Agent Manifest ecosystem artifacts are archived with DOI via Zenodo.
 ## License
 
 Specification and documentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-Infrastructure code: MIT
+Code: Apache-2.0 (CLI, client) · MIT (registry, Diplomat) · schema package and dataset: CC0 1.0
 
 Individual repositories may carry their own license terms.
 
@@ -104,6 +108,8 @@ Individual repositories may carry their own license terms.
 **Part of the [Agent Manifest](https://agent-manifest-spec.org) ecosystem**
 
 [Spec](https://github.com/agent-manifest/agent-manifest) ·
+[Client](https://github.com/agent-manifest/agent-manifest-client) ·
+[CLI](https://github.com/agent-manifest/agent-manifest-cli) ·
 [Registry](https://github.com/agent-manifest/agent-manifest-registry) ·
 [Dataset](https://github.com/agent-manifest/agent-manifest-dataset) ·
 [Ambassador](https://github.com/agent-manifest/agent-manifest-ambassador) ·
